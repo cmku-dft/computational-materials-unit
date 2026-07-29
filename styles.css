@@ -19,3 +19,10 @@
 /* Keep the PI portrait visually balanced with the biography. */
 .piProfile>img{width:80%;justify-self:center}
 @media(max-width:740px){.piProfile>img{width:min(80%,288px)}}
+
+/* Feature the defect artwork across the desktop hero while preserving the compact mobile composition. */
+@media(min-width:741px){
+  .hero{display:block;min-height:calc(100svh - 88px);background:linear-gradient(90deg,#f7f6f2 0%,#f7f6f2dd 37%,transparent 58%),url("assets/hero-defects-v2.webp") center/cover no-repeat}
+  .heroCopy{width:52%;min-height:calc(100svh - 88px)}
+  .visual{display:none}
+}
