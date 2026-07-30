@@ -26,3 +26,6 @@
   .heroCopy{width:52%;min-height:calc(100svh - 88px)}
   .visual{display:none}
 }
+
+/* Display collaborator portraits with the same circular treatment as student photos. */
+.person>img{display:block;width:58px;height:58px;border:2px solid var(--paper);border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px #0d234020}
