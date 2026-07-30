@@ -53,3 +53,6 @@
 
 /* Distinguish collaborator affiliation from each person's research specialty. */
 .person .affiliation{margin:-5px 0 9px;color:var(--navy);font-size:.74rem;font-weight:600;line-height:1.4}
+
+/* Make the department line in the institution banner an identifiable link. */
+.institution a:hover{text-decoration:underline;text-underline-offset:3px}
