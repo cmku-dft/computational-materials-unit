@@ -29,3 +29,24 @@
 
 /* Display collaborator portraits with the same circular treatment as student photos. */
 .person>img{display:block;width:58px;height:58px;border:2px solid var(--paper);border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px #0d234020}
+
+/* Turn the hero research strip into direct links to the four research areas. */
+.cred{grid-template-columns:repeat(4,minmax(0,1fr));width:min(760px,100%)}
+.cred a{position:relative;display:grid;grid-template-columns:36px minmax(0,1fr);gap:3px 10px;padding:10px 20px;border-left:1px solid #0d234033;transition:background .18s ease,transform .18s ease}
+.cred a:first-child{padding-left:0;border-left:0}
+.cred .credSymbol{grid-row:1/3;display:grid;place-items:center;width:36px;height:36px;padding:0;border:1px solid var(--ochre);color:var(--ochre2);font:600 .78rem var(--serif)}
+.cred b{align-self:end;font:600 1rem/1.05 var(--serif)}
+.cred small{grid-column:2;line-height:1.25}
+.cred i{position:absolute;top:9px;right:8px;color:var(--ochre2);font-style:normal;opacity:0;transform:translateX(-5px);transition:.18s ease}
+.cred a:hover{background:#fffdfa99;transform:translateY(-2px)}
+.cred a:hover i{opacity:1;transform:none}
+.researchCard:target{background:var(--paper);box-shadow:inset 4px 0 0 var(--ochre)}
+
+@media(max-width:740px){
+  .cred{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px;padding-top:18px}
+  .cred a{padding:12px 10px;border-top:1px solid #0d234033}
+  .cred a:first-child{padding-left:10px}
+  .cred a:nth-child(odd){border-left:0}
+  .cred a:nth-child(-n+2){border-top:0}
+  .cred small{display:block;font-size:.66rem}
+}
