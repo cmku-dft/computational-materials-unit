@@ -50,3 +50,6 @@
   .cred a:nth-child(-n+2){border-top:0}
   .cred small{display:block;font-size:.66rem}
 }
+
+/* Distinguish collaborator affiliation from each person's research specialty. */
+.person .affiliation{margin:-5px 0 9px;color:var(--navy);font-size:.74rem;font-weight:600;line-height:1.4}
