@@ -9,6 +9,7 @@ if (lightbox) {
       const thumbnail = button.querySelector('img');
       enlargedPhoto.src = button.dataset.full;
       enlargedPhoto.alt = thumbnail.alt;
+      enlargedPhoto.classList.toggle('portrait', thumbnail.naturalHeight > thumbnail.naturalWidth);
       lightbox.showModal();
     });
   });
