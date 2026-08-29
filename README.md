@@ -1,5 +1,5 @@
-# Computational Materials Unit
+# Computational Materials Unit — legacy address
 
-Public website of the Computational Materials Unit, Department of Physics, Faculty of Science, Kasetsart University.
+This repository preserves the former GitHub Pages URLs and redirects visitors to the canonical website at <https://cmku-dft.github.io/>.
 
-The site is hosted with GitHub Pages at <https://cmku-dft.github.io/computational-materials-unit/>.
+The current website source is maintained in the `cmku-dft/cmku-dft.github.io` repository.
